@@ -1,0 +1,13 @@
+# Repository pushes to https://github.com/ptscott/jmp_update.
+# Track only specified top-level entries. To add a new folder, add a
+# corresponding `!/<folder>` line below.
+/*
+!/.gitignore
+!/code_final
+
+# Common excludes within tracked subdirectories
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/.DS_Store
+**/*.log
+*.pyc
